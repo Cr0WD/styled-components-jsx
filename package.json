@@ -40,7 +40,7 @@
 		"access": "public"
 	},
 	"peerDependencies": {
-		"@types/react": "^19.3.3",
+		"@types/react": "^19.3.4",
 		"@types/styled-jsx": "^3.0.0",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
@@ -56,19 +56,19 @@
 	},
 	"devDependencies": {
 		"@manypkg/cli": "0.25.1",
-		"@types/react": "^19.3.3",
+		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
 		"@types/styled-jsx": "3.4.4",
-		"eslint": "10.16.0",
+		"eslint": "10.17.0",
 		"eslint-import-resolver-typescript": "4.4.6",
 		"eslint-plugin-import": "2.32.0",
 		"eslint-plugin-security": "4.2.1",
-		"oxfmt": "0.82.0",
-		"oxlint": "1.97.0",
+		"oxfmt": "0.83.0",
+		"oxlint": "1.98.0",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
 		"styled-jsx": "^5.1.7",
-		"typescript": "7.0.2"
+		"typescript": "7.1.2"
 	},
 	"packageManager": "yarn@1.22.22"
 }
